@@ -4,6 +4,8 @@ Agent skills repository for ObsidianCodes.
 
 ## busly
 
-Placeholder skill. Content to be completed.
+Build with [Busly](https://busly.obsidiancodes.com), the framework-agnostic event bus for micro-frontends, tabs and workers on one origin. Covers package choice, event contracts, dispatch/listen patterns for plain TS, React/Zustand and Angular/NgRx, and Busly's limits.
 
-Install (once ready): `npx skills add ObsidianCodes/skills --skill busly`
+```bash
+npx skills add obsidiancodes/skills --skill busly
+```
