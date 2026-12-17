@@ -5,7 +5,7 @@ description: Build code editors in Angular with `@obsidiancodes/ngx-codemirror`,
 
 # ngx-codemirror
 
-Angular adapter for CodeMirror 6: config through DI, state as signals, Angular templates inside CodeMirror. Not an abstraction layer: extensions, commands and types come from `@codemirror/*`, unchanged.
+Angular adapter for CodeMirror 6: config through DI, state as signals, Angular templates for specific parts of CodeMirror's UI. Not an abstraction layer: extensions, commands and types come from `@codemirror/*`, unchanged.
 
 Docs index for agents: https://ngx-codemirror.obsidiancodes.com/llms.txt (whole site in one file: `/llms-full.txt`). Every page also served as markdown: append `.md` to the URL.
 Runnable source, 1 file per feature: https://github.com/ObsidianCodes/ngx-codemirror-examples
@@ -101,6 +101,7 @@ withTheme({ light: myLight, dark: oneDark }),
 
 ## Limits (don't work around them)
 
+- Templates go in those places only. Your own Angular content can't be placed in the text itself (no inline widgets or custom gutter markers).
 - Signal forms only. No `ControlValueAccessor`: `formControl`, `formControlName` and `ngModel` don't work.
 - No wrapper for CodeMirror extensions or language packages. "Which extension do I need?" → https://codemirror.net/docs/ref/
 - Before 1.0: API can change. Check the docs for the installed version when something doesn't compile.
