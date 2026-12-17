@@ -1,4 +1,6 @@
-# Angular templates inside the editor
+# Angular templates for the editor's UI
+
+These are the only places that take a template. Nothing here puts Angular content in the text itself.
 
 Everything here goes inside `<ngx-code-mirror-editor>` (or the field, or a diff editor). Import each class into the component. The library styles nothing: classes are yours.
 
